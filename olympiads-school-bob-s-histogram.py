@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/oly21practice78
 # Submission: 4048711 (https://dmoj.ca/submission/4048711)
 # Language: Python (PY3)
-# Submitted: 2021-11-20T17:38:31+00:00
+# Submitted: November 20, 2021 at 05:38:31 PM UTC
 
 # Bob's Histogram
 
