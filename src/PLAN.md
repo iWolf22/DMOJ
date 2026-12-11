@@ -38,7 +38,7 @@ Use lowercase, hyphenated names without repeating the organizer prefix. Keep the
 # Problem URL: https://dmoj.ca/problem/ccc20j1
 # Submission: <ID and URL>
 # Language: <language and runtime key>
-# Submitted: <original submission date>
+# Submitted: 2020-12-20T00:35:50+00:00
 
 <original solution>
 ```
@@ -48,10 +48,10 @@ Use `#` for Python and `//` for C++ and C#; the account includes two accepted C#
 ## Commit format
 
 ```text
-Time: 0.042 s | Memory: 8.00 MiB | Score: 100/100 | Points: 3 - DMOJSync
+Time: 0.04 s | Memory: 8.00 MiB | Points: 3 - DMOJSync
 ```
 
-The body contains the same five metadata fields as the file header. **Score** is earned/maximum test-case score; **Points** is the problem’s point value. Values above are illustrative.
+The body contains the same five metadata fields as the file header. Runtime and memory use two decimal places. **Points** is the problem’s point value. Submission dates use UTC with second precision. Values above are illustrative.
 
 ## Rate limit and verification
 

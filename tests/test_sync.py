@@ -15,7 +15,7 @@ spec.loader.exec_module(sync)
 class SolutionTests(unittest.TestCase):
     def setUp(self):
         self.problem = {'code': 'ccc20j1', 'name': "CCC '20 J1 - Dog Treats", 'group': 'CCC', 'points': 3}
-        self.submission = {'id': 42, 'date': '2020-02-12T12:00:00Z', 'time': 0.042, 'memory': 8192,
+        self.submission = {'id': 42, 'date': '2020-12-19T19:35:50.123-05:00', 'time': 0.196004, 'memory': 8347,
                            'case_points': 100, 'case_total': 100}
         self.language = {'key': 'PY3', 'common_name': 'Python', 'short_name': 'Python 3'}
         self.lines = sync.metadata(self.problem, self.submission, self.language)
@@ -24,6 +24,7 @@ class SolutionTests(unittest.TestCase):
         self.assertEqual(sync.filename(self.problem, 'py'), 'ccc-2020-j1-dog-treats.py')
 
     def test_python_and_cpp_comments_leave_blank_line(self):
+        self.assertIn('Submitted: 2020-12-20T00:35:50+00:00', self.lines)
         for language, name, prefix in [('PY3', 'Python', '#'), ('CPP17', 'C++', '//'), ('MONOCS', 'C#', '//')]:
             extension, actual = sync.language_format({'key': language, 'common_name': name})
             text = sync.solution_text('original\n', self.lines, actual)
@@ -42,9 +43,10 @@ class SolutionTests(unittest.TestCase):
         lines = sync.metadata(self.problem, self.submission, {**self.language, 'short_name': ''})
         self.assertIn('Language: Python (PY3)', lines)
 
-    def test_commit_stats_distinguish_test_score_and_problem_points(self):
+    def test_commit_stats_round_time_and_memory_and_include_problem_points(self):
         message = sync.commit_message(self.submission, self.problem, self.lines)
-        self.assertIn('Time: 0.042 s | Memory: 8.00 MiB | Score: 100/100 | Points: 3 - DMOJSync', message)
+        self.assertEqual(message.splitlines()[0], 'Time: 0.20 s | Memory: 8.15 MiB | Points: 3 - DMOJSync')
+        self.assertIn('Submitted: 2020-12-20T00:35:50+00:00', message)
         self.assertIn('Submission: 42 (https://dmoj.ca/submission/42)', message)
 
     def test_newest_partial_or_rejudged_ac_does_not_replace_full_ac(self):
