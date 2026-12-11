@@ -2,7 +2,7 @@
 // Problem URL: https://dmoj.ca/problem/ccc10j5
 // Submission: 4876878 (https://dmoj.ca/submission/4876878)
 // Language: C++14 (CPP14)
-// Submitted: 2022-09-26T14:11:06+00:00
+// Submitted: September 26, 2022 at 02:11:06 PM UTC
 
 #include <iostream>
 #include <vector>
