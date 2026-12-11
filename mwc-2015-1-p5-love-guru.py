@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/mwc15c1p5
 # Submission: 3902515 (https://dmoj.ca/submission/3902515)
 # Language: PYPY3 (PYPY3)
-# Submitted: 2021-09-19T23:49:45+00:00
+# Submitted: September 19, 2021 at 11:49:45 PM UTC
 
 # MWC '15 #1 P5: Love Guru
 
