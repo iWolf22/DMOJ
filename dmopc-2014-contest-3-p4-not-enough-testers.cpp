@@ -2,7 +2,7 @@
 // Problem URL: https://dmoj.ca/problem/dmopc14c3p4
 // Submission: 4779769 (https://dmoj.ca/submission/4779769)
 // Language: C++14 (CPP14)
-// Submitted: 2022-08-18T18:10:55+00:00
+// Submitted: August 18, 2022 at 06:10:55 PM UTC
 
 #include <iostream>
 using namespace std;
