@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc98s2
 # Submission: 3462356 (https://dmoj.ca/submission/3462356)
 # Language: Python (PY3)
-# Submitted: 2021-03-02T01:30:36+00:00
+# Submitted: March 02, 2021 at 01:30:36 AM UTC
 
 # CCC '98 S2 - Cross Number Puzzle
 
