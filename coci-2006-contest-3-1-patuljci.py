@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/coci06c3p1
 # Submission: 3571784 (https://dmoj.ca/submission/3571784)
 # Language: Python (PY3)
-# Submitted: 2021-04-19T22:20:51+00:00
+# Submitted: April 19, 2021 at 10:20:51 PM UTC
 
 # COCI '06 Contest 3 #1 Patuljci
 
