@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ucc21p3
 # Submission: 4582650 (https://dmoj.ca/submission/4582650)
 # Language: Python (PY3)
-# Submitted: 2022-05-26T01:43:14+00:00
+# Submitted: May 26, 2022 at 01:43:14 AM UTC
 
 # UCC Coding Competition '21 P3 - Long Pizza
 
