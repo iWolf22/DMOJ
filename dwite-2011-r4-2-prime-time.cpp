@@ -2,7 +2,7 @@
 // Problem URL: https://dmoj.ca/problem/dwite11c4p2
 // Submission: 4778461 (https://dmoj.ca/submission/4778461)
 // Language: C++20 (CPP20)
-// Submitted: 2022-08-18T00:43:24+00:00
+// Submitted: August 18, 2022 at 12:43:24 AM UTC
 
 #include <iostream>
 #include <bits/stdc++.h>
