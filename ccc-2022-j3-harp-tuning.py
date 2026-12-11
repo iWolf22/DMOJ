@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc22j3
 # Submission: 4414970 (https://dmoj.ca/submission/4414970)
 # Language: Python (PY3)
-# Submitted: 2022-03-13T21:07:22+00:00
+# Submitted: March 13, 2022 at 09:07:22 PM UTC
 
 # CCC '22 J3 - Harp Tuning
 
