@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc00s4
 # Submission: 4366065 (https://dmoj.ca/submission/4366065)
 # Language: Python (PY3)
-# Submitted: 2022-02-21T04:11:45+00:00
+# Submitted: February 21, 2022 at 04:11:45 AM UTC
 
 # CCC '00 S4 - Golf
 
