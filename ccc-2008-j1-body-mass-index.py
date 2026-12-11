@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc08j1
 # Submission: 3199740 (https://dmoj.ca/submission/3199740)
 # Language: Python (PY3)
-# Submitted: 2020-12-12T16:33:04+00:00
+# Submitted: December 12, 2020 at 04:33:04 PM UTC
 
 num1 = float(input())
 num2 = float(input())
