@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ucc21p1
 # Submission: 3644947 (https://dmoj.ca/submission/3644947)
 # Language: Python (PY3)
-# Submitted: 2021-05-26T01:40:13+00:00
+# Submitted: May 26, 2021 at 01:40:13 AM UTC
 
 # UCC Coding Competition '21 P1 - Counterfeit Detection
 
