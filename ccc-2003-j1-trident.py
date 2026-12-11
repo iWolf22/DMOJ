@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc03j1
 # Submission: 2158477 (https://dmoj.ca/submission/2158477)
 # Language: Python (PY3)
-# Submitted: 2020-06-18T19:40:10+00:00
+# Submitted: June 18, 2020 at 07:40:10 PM UTC
 
 t = int(input())
 s = int(input())
