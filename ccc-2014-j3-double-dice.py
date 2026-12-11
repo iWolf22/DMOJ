@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc14j3
 # Submission: 3225215 (https://dmoj.ca/submission/3225215)
 # Language: Python (PY3)
-# Submitted: 2020-12-20T18:29:02+00:00
+# Submitted: December 20, 2020 at 06:29:02 PM UTC
 
 #CCC '14 J3 - Double Dice
 
