@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc10j1
 # Submission: 3165223 (https://dmoj.ca/submission/3165223)
 # Language: Python (PY3)
-# Submitted: 2020-11-29T16:32:25+00:00
+# Submitted: November 29, 2020 at 04:32:25 PM UTC
 
 num = int(input())
 
