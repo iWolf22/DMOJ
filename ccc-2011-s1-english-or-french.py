@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc11s1
 # Submission: 4189558 (https://dmoj.ca/submission/4189558)
 # Language: Python (PY3)
-# Submitted: 2022-01-08T17:27:55+00:00
+# Submitted: January 08, 2022 at 05:27:55 PM UTC
 
 # CCC '11 S1 - English or French
 
