@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc07s2
 # Submission: 3534667 (https://dmoj.ca/submission/3534667)
 # Language: Python (PY3)
-# Submitted: 2021-04-03T02:06:45+00:00
+# Submitted: April 03, 2021 at 02:06:45 AM UTC
 
 # CCC '07 S2 - Boxes
 
