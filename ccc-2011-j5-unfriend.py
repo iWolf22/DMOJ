@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc11j5
 # Submission: 4590414 (https://dmoj.ca/submission/4590414)
 # Language: Python (PY3)
-# Submitted: 2022-05-29T00:55:02+00:00
+# Submitted: May 29, 2022 at 12:55:02 AM UTC
 
 # CCC '11 J5 - Unfriend
 
