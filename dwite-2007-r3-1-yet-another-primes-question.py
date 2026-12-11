@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/dwite07c3p1
 # Submission: 3381593 (https://dmoj.ca/submission/3381593)
 # Language: Python (PY3)
-# Submitted: 2021-02-09T00:05:42+00:00
+# Submitted: February 09, 2021 at 12:05:42 AM UTC
 
 # DWITE '07 R3 #1 - Yet Another Primes Question
 
