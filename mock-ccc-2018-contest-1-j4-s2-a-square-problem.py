@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/nccc1j4s2
 # Submission: 3648122 (https://dmoj.ca/submission/3648122)
 # Language: Python (PY3)
-# Submitted: 2021-05-28T01:18:50+00:00
+# Submitted: May 28, 2021 at 01:18:50 AM UTC
 
 # Mock CCC '18 Contest 1 J4/S2 - A Square Problem
 
