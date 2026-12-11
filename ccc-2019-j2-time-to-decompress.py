@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc19j2
 # Submission: 3440118 (https://dmoj.ca/submission/3440118)
 # Language: Python (PY3)
-# Submitted: 2021-02-21T17:10:15+00:00
+# Submitted: February 21, 2021 at 05:10:15 PM UTC
 
 #CCC '19 J2 - Time to Decompress
 
