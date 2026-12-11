@@ -2,7 +2,7 @@
 // Problem URL: https://dmoj.ca/problem/ecoo19r1p1
 // Submission: 3945746 (https://dmoj.ca/submission/3945746)
 // Language: C++20 (CPP20)
-// Submitted: 2021-10-10T21:59:20+00:00
+// Submitted: October 10, 2021 at 09:59:20 PM UTC
 
 #include <bits/stdc++.h>
 

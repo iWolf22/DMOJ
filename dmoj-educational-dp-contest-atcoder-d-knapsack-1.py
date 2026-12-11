@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/dpd
 # Submission: 7297526 (https://dmoj.ca/submission/7297526)
 # Language: PYPY3 (PYPY3)
-# Submitted: 2025-09-06T18:11:42+00:00
+# Submitted: September 06, 2025 at 06:11:42 PM UTC
 
 n, W = map(int, input().split())
 

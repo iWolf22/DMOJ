@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc10j2
 # Submission: 3165372 (https://dmoj.ca/submission/3165372)
 # Language: Python (PY3)
-# Submitted: 2020-11-29T17:25:07+00:00
+# Submitted: November 29, 2020 at 05:25:07 PM UTC
 
 a = int(input())
 b = int(input())

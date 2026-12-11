@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc18j1
 # Submission: 3371306 (https://dmoj.ca/submission/3371306)
 # Language: Python (PY3)
-# Submitted: 2021-02-06T22:26:03+00:00
+# Submitted: February 06, 2021 at 10:26:03 PM UTC
 
 # CCC '18 J1 - Telemarketer or not?
 

@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc18j2
 # Submission: 3371351 (https://dmoj.ca/submission/3371351)
 # Language: Python (PY3)
-# Submitted: 2021-02-06T22:30:59+00:00
+# Submitted: February 06, 2021 at 10:30:59 PM UTC
 
 #CCC '18 J2 - Occupy parking
 

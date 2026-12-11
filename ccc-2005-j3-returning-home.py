@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc05j3
 # Submission: 3542177 (https://dmoj.ca/submission/3542177)
 # Language: Python (PY3)
-# Submitted: 2021-04-05T16:31:01+00:00
+# Submitted: April 05, 2021 at 04:31:01 PM UTC
 
 # CCC '05 J3 - Returning Home
 

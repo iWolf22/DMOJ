@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/nccc3j1
 # Submission: 2130386 (https://dmoj.ca/submission/2130386)
 # Language: Python (PY3)
-# Submitted: 2020-06-05T03:00:59+00:00
+# Submitted: June 05, 2020 at 03:00:59 AM UTC
 
 num = int(input())
 a = 0

@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc12j1
 # Submission: 4576592 (https://dmoj.ca/submission/4576592)
 # Language: Python (PY3)
-# Submitted: 2022-05-23T13:59:50+00:00
+# Submitted: May 23, 2022 at 01:59:50 PM UTC
 
 # CCC '12 J1 - Speed fines are not fine!
 

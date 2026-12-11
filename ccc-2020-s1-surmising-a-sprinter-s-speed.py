@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc20s1
 # Submission: 4753120 (https://dmoj.ca/submission/4753120)
 # Language: Python (PY3)
-# Submitted: 2022-08-06T23:36:50+00:00
+# Submitted: August 06, 2022 at 11:36:50 PM UTC
 
 # CCC '20 S1 - Surmising a Sprinter's Speed
 

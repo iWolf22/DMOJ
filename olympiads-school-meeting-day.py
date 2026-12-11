@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/oly22practice25
 # Submission: 4478709 (https://dmoj.ca/submission/4478709)
 # Language: Python (PY3)
-# Submitted: 2022-04-04T00:17:38+00:00
+# Submitted: April 04, 2022 at 12:17:38 AM UTC
 
 # Meeting Day
 

@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/usaco21janb1
 # Submission: 3367421 (https://dmoj.ca/submission/3367421)
 # Language: Python (PY3)
-# Submitted: 2021-02-06T01:48:52+00:00
+# Submitted: February 06, 2021 at 01:48:52 AM UTC
 
 #USACO 2021 January Bronze P1 - Uddered but not Herd
 

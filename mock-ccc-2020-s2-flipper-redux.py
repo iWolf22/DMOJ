@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/mccc1s2
 # Submission: 3472376 (https://dmoj.ca/submission/3472376)
 # Language: Python (PY3)
-# Submitted: 2021-03-07T17:21:05+00:00
+# Submitted: March 07, 2021 at 05:21:05 PM UTC
 
 # Mock CCC '20 S2 - Flipper Redux
 

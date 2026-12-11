@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/dwite08c2p2
 # Submission: 3491120 (https://dmoj.ca/submission/3491120)
 # Language: Python (PY3)
-# Submitted: 2021-03-16T00:21:25+00:00
+# Submitted: March 16, 2021 at 12:21:25 AM UTC
 
 # DWITE '08 R2 #2 - My favourite digit
 

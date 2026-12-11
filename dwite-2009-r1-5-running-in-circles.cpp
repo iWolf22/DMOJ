@@ -2,7 +2,7 @@
 // Problem URL: https://dmoj.ca/problem/dwite09c1p5
 // Submission: 4943940 (https://dmoj.ca/submission/4943940)
 // Language: C++14 (CPP14)
-// Submitted: 2022-10-16T23:55:31+00:00
+// Submitted: October 16, 2022 at 11:55:31 PM UTC
 
 #include <iostream>
 #include <vector>

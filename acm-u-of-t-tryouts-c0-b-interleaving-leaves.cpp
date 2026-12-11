@@ -2,7 +2,7 @@
 // Problem URL: https://dmoj.ca/problem/acmtryouts0b
 // Submission: 3685682 (https://dmoj.ca/submission/3685682)
 // Language: C++20 (CPP20)
-// Submitted: 2021-06-19T00:57:40+00:00
+// Submitted: June 19, 2021 at 12:57:40 AM UTC
 
 #include <iostream>
 #include <string>

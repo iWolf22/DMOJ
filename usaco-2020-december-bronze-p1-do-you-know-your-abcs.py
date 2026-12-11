@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/usaco20decb1
 # Submission: 3294339 (https://dmoj.ca/submission/3294339)
 # Language: Python (PY3)
-# Submitted: 2021-01-16T15:50:09+00:00
+# Submitted: January 16, 2021 at 03:50:09 PM UTC
 
 num_list1 = input().split()
 num_list = []

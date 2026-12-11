@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/oly21practice82
 # Submission: 4034252 (https://dmoj.ca/submission/4034252)
 # Language: Python (PY3)
-# Submitted: 2021-11-14T19:50:13+00:00
+# Submitted: November 14, 2021 at 07:50:13 PM UTC
 
 # Bob's Box
 

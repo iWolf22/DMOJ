@@ -11,6 +11,7 @@ import os
 from pathlib import Path
 import re
 import socket
+from stat import S_IMODE
 import subprocess
 import sys
 import tempfile
@@ -145,7 +146,7 @@ def filename(problem, extension):
 
 def metadata(problem, submission, language):
     submitted = datetime.fromisoformat(submission['date'].replace('Z', '+00:00'))
-    submitted = submitted.astimezone(timezone.utc).isoformat(timespec='seconds')
+    submitted = submitted.astimezone(timezone.utc).strftime('%B %d, %Y at %I:%M:%S %p UTC')
     return [f'Problem: {problem["name"]} ({problem["code"]})',
             f'Problem URL: {BASE}/problem/{problem["code"]}',
             f'Submission: {submission["id"]} ({BASE}/submission/{submission["id"]})',
@@ -218,6 +219,8 @@ def save_solution(repo, problem, name, content, message, dry_run, known_paths=No
         temp.write(content)
     temporary = Path(temp.name)
     try:
+        if target.exists():
+            temporary.chmod(S_IMODE(target.stat().st_mode))
         temporary.replace(target)
         repo.index.add([name])
         if obsolete:

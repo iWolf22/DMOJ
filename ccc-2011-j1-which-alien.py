@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc11j1
 # Submission: 3339609 (https://dmoj.ca/submission/3339609)
 # Language: Python (PY3)
-# Submitted: 2021-01-30T18:26:59+00:00
+# Submitted: January 30, 2021 at 06:26:59 PM UTC
 
 #CCC '11 J1 - Which Alien?
 

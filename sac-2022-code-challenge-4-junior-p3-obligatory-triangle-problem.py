@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/sac22cc4jp3
 # Submission: 4478006 (https://dmoj.ca/submission/4478006)
 # Language: Python (PY3)
-# Submitted: 2022-04-03T21:24:41+00:00
+# Submitted: April 03, 2022 at 09:24:41 PM UTC
 
 # SAC '22 Code Challenge 4 Junior P3 - Obligatory Triangle Problem
 

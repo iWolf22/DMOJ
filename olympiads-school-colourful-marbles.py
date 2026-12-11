@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/oly22practice26
 # Submission: 4478533 (https://dmoj.ca/submission/4478533)
 # Language: Python (PY3)
-# Submitted: 2022-04-03T23:35:48+00:00
+# Submitted: April 03, 2022 at 11:35:48 PM UTC
 
 # Colourful Marbles
 

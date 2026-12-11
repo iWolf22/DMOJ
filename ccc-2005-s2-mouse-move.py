@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc05s2
 # Submission: 3542277 (https://dmoj.ca/submission/3542277)
 # Language: Python (PY3)
-# Submitted: 2021-04-05T17:12:23+00:00
+# Submitted: April 05, 2021 at 05:12:23 PM UTC
 
 # CCC '05 S2 - Mouse Move
 

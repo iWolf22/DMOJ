@@ -2,7 +2,7 @@
 // Problem URL: https://dmoj.ca/problem/ccc21s1
 // Submission: 3901622 (https://dmoj.ca/submission/3901622)
 // Language: C++20 (CPP20)
-// Submitted: 2021-09-19T17:52:40+00:00
+// Submitted: September 19, 2021 at 05:52:40 PM UTC
 
 #include <bits/stdc++.h>
 

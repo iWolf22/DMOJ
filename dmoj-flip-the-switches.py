@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/fts
 # Submission: 3472327 (https://dmoj.ca/submission/3472327)
 # Language: Python (PY3)
-# Submitted: 2021-03-07T16:42:53+00:00
+# Submitted: March 07, 2021 at 04:42:53 PM UTC
 
 # Flip the Switches
 

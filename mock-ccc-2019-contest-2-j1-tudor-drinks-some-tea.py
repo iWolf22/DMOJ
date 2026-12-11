@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/nccc7j1
 # Submission: 2092598 (https://dmoj.ca/submission/2092598)
 # Language: Python (PY3)
-# Submitted: 2020-05-16T02:11:39+00:00
+# Submitted: May 16, 2020 at 02:11:39 AM UTC
 
 a = input("")
 b = input("")

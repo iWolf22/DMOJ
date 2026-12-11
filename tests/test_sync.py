@@ -1,6 +1,7 @@
 """Offline checks for file safety, metadata, and per-problem Git commits."""
 import importlib.util
 import asyncio
+import os
 from pathlib import Path
 import tempfile
 import unittest
@@ -24,7 +25,7 @@ class SolutionTests(unittest.TestCase):
         self.assertEqual(sync.filename(self.problem, 'py'), 'ccc-2020-j1-dog-treats.py')
 
     def test_python_and_cpp_comments_leave_blank_line(self):
-        self.assertIn('Submitted: 2020-12-20T00:35:50+00:00', self.lines)
+        self.assertIn('Submitted: December 20, 2020 at 12:35:50 AM UTC', self.lines)
         for language, name, prefix in [('PY3', 'Python', '#'), ('CPP17', 'C++', '//'), ('MONOCS', 'C#', '//')]:
             extension, actual = sync.language_format({'key': language, 'common_name': name})
             text = sync.solution_text('original\n', self.lines, actual)
@@ -46,7 +47,7 @@ class SolutionTests(unittest.TestCase):
     def test_commit_stats_round_time_and_memory_and_include_problem_points(self):
         message = sync.commit_message(self.submission, self.problem, self.lines)
         self.assertEqual(message.splitlines()[0], 'Time: 0.20 s | Memory: 8.15 MiB | Points: 3 - DMOJSync')
-        self.assertIn('Submitted: 2020-12-20T00:35:50+00:00', message)
+        self.assertIn('Submitted: December 20, 2020 at 12:35:50 AM UTC', message)
         self.assertIn('Submission: 42 (https://dmoj.ca/submission/42)', message)
 
     def test_newest_partial_or_rejudged_ac_does_not_replace_full_ac(self):
@@ -91,6 +92,12 @@ class SolutionTests(unittest.TestCase):
                 sync.save_solution(repo, {**self.problem, 'code': 'ccc20j'}, name, content, 'prefix collision', False)
             self.assertTrue(save(name, content.replace('print(1)', 'print(2)'), dry=True))
             self.assertEqual(repo.head.commit.hexsha, head)
+            if os.name != 'nt':
+                (root / name).chmod(0o755)
+                repo.index.add([name])
+                repo.index.commit('mark solution executable')
+                self.assertTrue(save(name, content.replace('print(1)', 'print(2)')))
+                self.assertEqual((repo.head.commit.tree / name).mode, 0o100755)
             new_name = sync.filename(self.problem, 'cpp')
             self.assertTrue(save(new_name, sync.solution_text('int main() {}\n', self.lines, '//')))
             self.assertFalse((root / name).exists())

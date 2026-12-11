@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/oly22practice57
 # Submission: 4626320 (https://dmoj.ca/submission/4626320)
 # Language: PYPY3 (PYPY3)
-# Submitted: 2022-06-13T00:19:26+00:00
+# Submitted: June 13, 2022 at 12:19:26 AM UTC
 
 # Pyramid
 

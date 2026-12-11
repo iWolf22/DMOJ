@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/nccc2j1
 # Submission: 2129277 (https://dmoj.ca/submission/2129277)
 # Language: Python (PY3)
-# Submitted: 2020-06-04T02:54:27+00:00
+# Submitted: June 04, 2020 at 02:54:27 AM UTC
 
 num = input("").split()
 a = int(num[0])

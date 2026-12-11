@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/vmss7wc16c3p2
 # Submission: 3978684 (https://dmoj.ca/submission/3978684)
 # Language: Python (PY3)
-# Submitted: 2021-10-24T17:12:16+00:00
+# Submitted: October 24, 2021 at 05:12:16 PM UTC
 
 # VM7WC '16 #3 Silver - Can Shahir even get there
 

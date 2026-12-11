@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/usaco21febb1
 # Submission: 3483062 (https://dmoj.ca/submission/3483062)
 # Language: Python (PY3)
-# Submitted: 2021-03-13T14:50:34+00:00
+# Submitted: March 13, 2021 at 02:50:34 PM UTC
 
 # USACO 2021 February Contest, Bronze
 

@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc19s1
 # Submission: 3440307 (https://dmoj.ca/submission/3440307)
 # Language: Python (PY3)
-# Submitted: 2021-02-21T18:07:07+00:00
+# Submitted: February 21, 2021 at 06:07:07 PM UTC
 
 # CCC '19 S1 - Flipper
 

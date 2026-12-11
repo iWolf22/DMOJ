@@ -2,7 +2,7 @@
 // Problem URL: https://dmoj.ca/problem/gfssoc1j4
 // Submission: 3694986 (https://dmoj.ca/submission/3694986)
 // Language: C++20 (CPP20)
-// Submitted: 2021-06-24T17:31:25+00:00
+// Submitted: June 24, 2021 at 05:31:25 PM UTC
 
 #include <iostream>
 using namespace std;

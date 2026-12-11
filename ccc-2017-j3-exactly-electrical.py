@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc17j3
 # Submission: 3320087 (https://dmoj.ca/submission/3320087)
 # Language: Python (PY3)
-# Submitted: 2021-01-24T16:51:20+00:00
+# Submitted: January 24, 2021 at 04:51:20 PM UTC
 
 #CCC '17 J3 - Exactly Electrical
 

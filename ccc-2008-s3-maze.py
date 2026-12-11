@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc08s3
 # Submission: 3998344 (https://dmoj.ca/submission/3998344)
 # Language: Python (PY3)
-# Submitted: 2021-11-01T00:30:48+00:00
+# Submitted: November 01, 2021 at 12:30:48 AM UTC
 
 #CCC '08 S3 - Maze
 

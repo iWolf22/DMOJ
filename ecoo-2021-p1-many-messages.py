@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ecoo21p1
 # Submission: 3605218 (https://dmoj.ca/submission/3605218)
 # Language: Python (PY3)
-# Submitted: 2021-05-04T02:17:43+00:00
+# Submitted: May 04, 2021 at 02:17:43 AM UTC
 
 # Many Messages
 

@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ecoo15r2p3
 # Submission: 3556279 (https://dmoj.ca/submission/3556279)
 # Language: Python (PY3)
-# Submitted: 2021-04-11T23:03:41+00:00
+# Submitted: April 11, 2021 at 11:03:41 PM UTC
 
 import math
 

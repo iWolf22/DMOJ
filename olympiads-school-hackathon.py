@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/oly20practice25
 # Submission: 4433953 (https://dmoj.ca/submission/4433953)
 # Language: PYPY3 (PYPY3)
-# Submitted: 2022-03-20T18:40:28+00:00
+# Submitted: March 20, 2022 at 06:40:28 PM UTC
 
 # Hackathon
 

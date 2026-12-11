@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/oly20practice78
 # Submission: 4415101 (https://dmoj.ca/submission/4415101)
 # Language: PYPY3 (PYPY3)
-# Submitted: 2022-03-13T21:50:16+00:00
+# Submitted: March 13, 2022 at 09:50:16 PM UTC
 
 # Bob's Apple Shopping
 

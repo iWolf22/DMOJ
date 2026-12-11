@@ -2,7 +2,7 @@
 // Problem URL: https://dmoj.ca/problem/graph3p1
 // Submission: 4922733 (https://dmoj.ca/submission/4922733)
 // Language: C++14 (CPP14)
-// Submitted: 2022-10-10T00:21:29+00:00
+// Submitted: October 10, 2022 at 12:21:29 AM UTC
 
 #include <iostream>
 #include <vector>

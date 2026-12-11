@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc16j1
 # Submission: 3228316 (https://dmoj.ca/submission/3228316)
 # Language: Python (PY3)
-# Submitted: 2020-12-21T17:11:47+00:00
+# Submitted: December 21, 2020 at 05:11:47 PM UTC
 
 #CCC '16 J1 - Tournament Selection
 

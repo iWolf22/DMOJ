@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc13s1
 # Submission: 3223325 (https://dmoj.ca/submission/3223325)
 # Language: Python (PY3)
-# Submitted: 2020-12-20T01:13:11+00:00
+# Submitted: December 20, 2020 at 01:13:11 AM UTC
 
 #CCC '13 S1 - From 1987 to 2013
 

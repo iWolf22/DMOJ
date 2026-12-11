@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/usaco21janb3
 # Submission: 3960524 (https://dmoj.ca/submission/3960524)
 # Language: Python (PY3)
-# Submitted: 2021-10-16T18:21:34+00:00
+# Submitted: October 16, 2021 at 06:21:34 PM UTC
 
 # USACO 2021 January Bronze P3 - Just Stalling
 

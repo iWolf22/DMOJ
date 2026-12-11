@@ -2,7 +2,7 @@
 // Problem URL: https://dmoj.ca/problem/primes1
 // Submission: 4773408 (https://dmoj.ca/submission/4773408)
 // Language: C++20 (CPP20)
-// Submitted: 2022-08-15T20:23:17+00:00
+// Submitted: August 15, 2022 at 08:23:17 PM UTC
 
 #include <iostream>
 #include <bits/stdc++.h>

@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/usaco22febb3
 # Submission: 4414989 (https://dmoj.ca/submission/4414989)
 # Language: Python (PY3)
-# Submitted: 2022-03-13T21:12:19+00:00
+# Submitted: March 13, 2022 at 09:12:19 PM UTC
 
 # USACO 2022 February Contest, Bronze
 # Problem 3. Blocks

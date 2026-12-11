@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc13j4
 # Submission: 3223191 (https://dmoj.ca/submission/3223191)
 # Language: Python (PY3)
-# Submitted: 2020-12-20T00:45:37+00:00
+# Submitted: December 20, 2020 at 12:45:37 AM UTC
 
 #CCC '13 J4 - Time on task
 

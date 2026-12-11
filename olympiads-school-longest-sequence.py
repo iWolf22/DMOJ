@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/oly22practice27
 # Submission: 4478455 (https://dmoj.ca/submission/4478455)
 # Language: Python (PY3)
-# Submitted: 2022-04-03T23:16:16+00:00
+# Submitted: April 03, 2022 at 11:16:16 PM UTC
 
 # Longest Sequence
 

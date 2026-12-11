@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/coci16c1p1
 # Submission: 3672235 (https://dmoj.ca/submission/3672235)
 # Language: Python (PY3)
-# Submitted: 2021-06-12T01:17:54+00:00
+# Submitted: June 12, 2021 at 01:17:54 AM UTC
 
 # COCI '16 Contest 1 #1 Tarifa
 

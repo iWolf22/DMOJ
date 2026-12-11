@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc02s1
 # Submission: 4568564 (https://dmoj.ca/submission/4568564)
 # Language: Python (PY3)
-# Submitted: 2022-05-19T01:12:08+00:00
+# Submitted: May 19, 2022 at 01:12:08 AM UTC
 
 # CCC '02 S1 - The Students' Council Breakfast
 

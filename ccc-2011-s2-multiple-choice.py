@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc11s2
 # Submission: 4191092 (https://dmoj.ca/submission/4191092)
 # Language: Python (PY3)
-# Submitted: 2022-01-09T03:37:33+00:00
+# Submitted: January 09, 2022 at 03:37:33 AM UTC
 
 # CCC '11 S2 - Multiple Choice
 

@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc12s2
 # Submission: 4576917 (https://dmoj.ca/submission/4576917)
 # Language: Python (PY3)
-# Submitted: 2022-05-23T16:42:05+00:00
+# Submitted: May 23, 2022 at 04:42:05 PM UTC
 
 # CCC '12 S2 - Aromatic Numbers
 

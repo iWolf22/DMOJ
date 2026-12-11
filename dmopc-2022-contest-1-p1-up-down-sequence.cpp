@@ -2,7 +2,7 @@
 // Problem URL: https://dmoj.ca/problem/dmopc22c1p1
 // Submission: 4944063 (https://dmoj.ca/submission/4944063)
 // Language: C++14 (CPP14)
-// Submitted: 2022-10-17T00:33:10+00:00
+// Submitted: October 17, 2022 at 12:33:10 AM UTC
 
 #include <iostream>
 

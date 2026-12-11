@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/dmopc18c6p1
 # Submission: 3294412 (https://dmoj.ca/submission/3294412)
 # Language: Python (PY3)
-# Submitted: 2021-01-16T16:22:25+00:00
+# Submitted: January 16, 2021 at 04:22:25 PM UTC
 
 # DMOPC '18 Contest 6 P1 - DNA or RNA?
 

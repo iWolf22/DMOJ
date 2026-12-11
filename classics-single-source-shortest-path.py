@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/sssp
 # Submission: 4236721 (https://dmoj.ca/submission/4236721)
 # Language: Python (PY3)
-# Submitted: 2022-01-23T00:35:58+00:00
+# Submitted: January 23, 2022 at 12:35:58 AM UTC
 
 # Single Source Shortest Path
 

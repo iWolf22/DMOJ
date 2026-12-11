@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ecoo21p2
 # Submission: 3605220 (https://dmoj.ca/submission/3605220)
 # Language: Python (PY3)
-# Submitted: 2021-05-04T02:18:07+00:00
+# Submitted: May 04, 2021 at 02:18:07 AM UTC
 
 DNA = input()
 

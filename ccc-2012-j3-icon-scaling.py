@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc12j3
 # Submission: 4576655 (https://dmoj.ca/submission/4576655)
 # Language: Python (PY3)
-# Submitted: 2022-05-23T14:41:27+00:00
+# Submitted: May 23, 2022 at 02:41:27 PM UTC
 
 # CCC '12 J3 - Icon Scaling
 

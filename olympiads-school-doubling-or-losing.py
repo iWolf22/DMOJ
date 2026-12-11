@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/oly21practice87
 # Submission: 4126017 (https://dmoj.ca/submission/4126017)
 # Language: Python (PY3)
-# Submitted: 2021-12-21T02:48:07+00:00
+# Submitted: December 21, 2021 at 02:48:07 AM UTC
 
 # Doubling or Losing
 

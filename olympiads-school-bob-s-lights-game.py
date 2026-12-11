@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/oly20practice75
 # Submission: 4765190 (https://dmoj.ca/submission/4765190)
 # Language: Python (PY3)
-# Submitted: 2022-08-11T22:30:38+00:00
+# Submitted: August 11, 2022 at 10:30:38 PM UTC
 
 # Bob's Lights Game
 

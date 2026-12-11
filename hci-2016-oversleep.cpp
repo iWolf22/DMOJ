@@ -2,7 +2,7 @@
 // Problem URL: https://dmoj.ca/problem/hci16oversleep
 // Submission: 4898656 (https://dmoj.ca/submission/4898656)
 // Language: C++14 (CPP14)
-// Submitted: 2022-10-03T00:26:56+00:00
+// Submitted: October 03, 2022 at 12:26:56 AM UTC
 
 #include <iostream>
 #include <string>

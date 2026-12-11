@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc12j4
 # Submission: 3427634 (https://dmoj.ca/submission/3427634)
 # Language: Python (PY3)
-# Submitted: 2021-02-17T03:05:26+00:00
+# Submitted: February 17, 2021 at 03:05:26 AM UTC
 
 # CCC '12 J4 - Big Bang Secrets
 

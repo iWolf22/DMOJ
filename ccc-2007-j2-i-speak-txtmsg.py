@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc07j2
 # Submission: 2961234 (https://dmoj.ca/submission/2961234)
 # Language: Python (PY3)
-# Submitted: 2020-08-20T19:35:16+00:00
+# Submitted: August 20, 2020 at 07:35:16 PM UTC
 
 list1 = {"CU":"see you",":-)":"I'm happy",":-(":"I'm unhappy",";-)":"wink",":-P":"stick out my tongue","(~.~)":"sleepy","TA":"totally awesome","CCC":"Canadian Computing Competition","CUZ":"because","TY":"thank-you","YW":"you're welcome" ,"TTYL" : "talk to you later"}
 list2 = []

@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/usaco20decb2
 # Submission: 3294340 (https://dmoj.ca/submission/3294340)
 # Language: Python (PY3)
-# Submitted: 2021-01-16T15:50:28+00:00
+# Submitted: January 16, 2021 at 03:50:28 PM UTC
 
 counter = 0
 ran = int(input())

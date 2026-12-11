@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ecoo20p2
 # Submission: 3945893 (https://dmoj.ca/submission/3945893)
 # Language: Python (PY3)
-# Submitted: 2021-10-10T23:13:43+00:00
+# Submitted: October 10, 2021 at 11:13:43 PM UTC
 
 test_cases = int(input())
 

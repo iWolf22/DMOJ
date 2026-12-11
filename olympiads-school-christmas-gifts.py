@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/oly19practice73
 # Submission: 3961483 (https://dmoj.ca/submission/3961483)
 # Language: Python (PY3)
-# Submitted: 2021-10-17T00:20:25+00:00
+# Submitted: October 17, 2021 at 12:20:25 AM UTC
 
 # Christmas Gifts
 

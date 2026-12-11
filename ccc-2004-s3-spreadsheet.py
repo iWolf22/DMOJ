@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc04s3
 # Submission: 4794088 (https://dmoj.ca/submission/4794088)
 # Language: Python (PY3)
-# Submitted: 2022-08-24T01:45:39+00:00
+# Submitted: August 24, 2022 at 01:45:39 AM UTC
 
 # CCC '04 S3 - Spreadsheet
 

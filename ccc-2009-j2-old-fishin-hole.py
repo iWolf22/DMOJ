@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc09j2
 # Submission: 4448284 (https://dmoj.ca/submission/4448284)
 # Language: Python (PY3)
-# Submitted: 2022-03-26T02:38:19+00:00
+# Submitted: March 26, 2022 at 02:38:19 AM UTC
 
 # CCC '09 J2 - Old Fishin' Hole
 

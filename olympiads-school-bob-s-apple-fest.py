@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/oly21practice56
 # Submission: 3687191 (https://dmoj.ca/submission/3687191)
 # Language: Python (PY3)
-# Submitted: 2021-06-19T22:03:55+00:00
+# Submitted: June 19, 2021 at 10:03:55 PM UTC
 
 # Bob's Apple Fest
 

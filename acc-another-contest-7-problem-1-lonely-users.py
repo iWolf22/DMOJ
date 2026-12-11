@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/acc7p1
 # Submission: 3557676 (https://dmoj.ca/submission/3557676)
 # Language: Python (PY3)
-# Submitted: 2021-04-12T16:11:21+00:00
+# Submitted: April 12, 2021 at 04:11:21 PM UTC
 
 # Another Contest 7 Problem 1 - Lonely Users
 
