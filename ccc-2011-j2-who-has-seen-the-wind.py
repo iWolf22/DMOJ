@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc11j2
 # Submission: 3339671 (https://dmoj.ca/submission/3339671)
 # Language: Python (PY3)
-# Submitted: 2021-01-30T18:41:41+00:00
+# Submitted: January 30, 2021 at 06:41:41 PM UTC
 
 # CCC '11 J2 - Who Has Seen The Wind
 
