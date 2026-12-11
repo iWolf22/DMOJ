@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/nccc3j4s2
 # Submission: 3672334 (https://dmoj.ca/submission/3672334)
 # Language: Python (PY3)
-# Submitted: 2021-06-12T02:11:09+00:00
+# Submitted: June 12, 2021 at 02:11:09 AM UTC
 
 # Mock CCC '18 Contest 3 J4/S2 - A Median Problem
 
