@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/oly21practice23
 # Submission: 3506018 (https://dmoj.ca/submission/3506018)
 # Language: Python (PY3)
-# Submitted: 2021-03-22T20:22:25+00:00
+# Submitted: March 22, 2021 at 08:22:25 PM UTC
 
 num = input().split()
 
