@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ucc21p2
 # Submission: 4582636 (https://dmoj.ca/submission/4582636)
 # Language: Python (PY3)
-# Submitted: 2022-05-26T01:29:34+00:00
+# Submitted: May 26, 2022 at 01:29:34 AM UTC
 
 # UCC Coding Competition '21 P2 - Emerald Exchange
 
