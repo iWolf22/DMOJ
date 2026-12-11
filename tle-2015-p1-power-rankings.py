@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/tle15p1
 # Submission: 3433403 (https://dmoj.ca/submission/3433403)
 # Language: Python (PY3)
-# Submitted: 2021-02-18T20:33:10+00:00
+# Submitted: February 18, 2021 at 08:33:10 PM UTC
 
 # TLE '15 P1 - Power Rankings
 
