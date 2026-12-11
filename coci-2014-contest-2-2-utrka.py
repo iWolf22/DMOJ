@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/coci14c2p2
 # Submission: 3956905 (https://dmoj.ca/submission/3956905)
 # Language: Python (PY3)
-# Submitted: 2021-10-15T02:21:41+00:00
+# Submitted: October 15, 2021 at 02:21:41 AM UTC
 
 # COCI '14 Contest 2 #2 Utrka
 
