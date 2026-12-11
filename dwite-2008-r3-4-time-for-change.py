@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/dwite08c3p4
 # Submission: 4476829 (https://dmoj.ca/submission/4476829)
 # Language: Python (PY3)
-# Submitted: 2022-04-03T17:12:22+00:00
+# Submitted: April 03, 2022 at 05:12:22 PM UTC
 
 # DWITE '08 R3 #4 - Time for change
 
