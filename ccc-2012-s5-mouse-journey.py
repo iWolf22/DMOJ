@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc12s5
 # Submission: 4577229 (https://dmoj.ca/submission/4577229)
 # Language: Python (PY3)
-# Submitted: 2022-05-23T18:52:52+00:00
+# Submitted: May 23, 2022 at 06:52:52 PM UTC
 
 # CCC '12 S5 - Mouse Journey
 
