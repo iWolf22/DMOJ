@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/oly21practice54
 # Submission: 3687211 (https://dmoj.ca/submission/3687211)
 # Language: Python (PY3)
-# Submitted: 2021-06-19T22:11:44+00:00
+# Submitted: June 19, 2021 at 10:11:44 PM UTC
 
 # Bob's Hated Number List
 
