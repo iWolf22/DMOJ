@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc05s1
 # Submission: 3522192 (https://dmoj.ca/submission/3522192)
 # Language: Python (PY3)
-# Submitted: 2021-04-01T01:40:21+00:00
+# Submitted: April 01, 2021 at 01:40:21 AM UTC
 
 string_list = []
 num = int(input())
