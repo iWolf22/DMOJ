@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc22s2
 # Submission: 4853149 (https://dmoj.ca/submission/4853149)
 # Language: Python (PY3)
-# Submitted: 2022-09-18T23:40:44+00:00
+# Submitted: September 18, 2022 at 11:40:44 PM UTC
 
 num_same = int(input())
 
