@@ -2,7 +2,7 @@
 // Problem URL: https://dmoj.ca/problem/usaco19decbronze1
 // Submission: 3913125 (https://dmoj.ca/submission/3913125)
 // Language: C++20 (CPP20)
-// Submitted: 2021-09-25T20:25:12+00:00
+// Submitted: September 25, 2021 at 08:25:12 PM UTC
 
 #include <bits/stdc++.h>
 
