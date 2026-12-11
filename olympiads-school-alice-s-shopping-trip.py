@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/oly20practice24
 # Submission: 4753147 (https://dmoj.ca/submission/4753147)
 # Language: Python (PY3)
-# Submitted: 2022-08-06T23:41:16+00:00
+# Submitted: August 06, 2022 at 11:41:16 PM UTC
 
 num_time, num_nodes = list(map(int,input().split()))
 
