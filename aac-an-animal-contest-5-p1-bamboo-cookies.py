@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/aac5p1
 # Submission: 4300671 (https://dmoj.ca/submission/4300671)
 # Language: Python (PY3)
-# Submitted: 2022-02-06T22:20:36+00:00
+# Submitted: February 06, 2022 at 10:20:36 PM UTC
 
 # An Animal Contest 5 P1 - Bamboo Cookies
 
