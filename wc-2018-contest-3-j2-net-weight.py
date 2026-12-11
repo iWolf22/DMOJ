@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/wc18c3j2
 # Submission: 4265632 (https://dmoj.ca/submission/4265632)
 # Language: Python (PY3)
-# Submitted: 2022-01-30T01:51:16+00:00
+# Submitted: January 30, 2022 at 01:51:16 AM UTC
 
 # WC '18 Contest 3 J2 - Net Weight
 
