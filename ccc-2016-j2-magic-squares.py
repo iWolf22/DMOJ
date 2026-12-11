@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc16j2
 # Submission: 3228348 (https://dmoj.ca/submission/3228348)
 # Language: Python (PY3)
-# Submitted: 2020-12-21T17:26:51+00:00
+# Submitted: December 21, 2020 at 05:26:51 PM UTC
 
 def find_magic(total_list,base_num):
     for i in range(len(total_list)):
