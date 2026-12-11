@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc12j2
 # Submission: 4576602 (https://dmoj.ca/submission/4576602)
 # Language: Python (PY3)
-# Submitted: 2022-05-23T14:04:32+00:00
+# Submitted: May 23, 2022 at 02:04:32 PM UTC
 
 # CCC '12 J2 - Sounds fishy!
 
