@@ -2,7 +2,7 @@
 // Problem URL: https://dmoj.ca/problem/boolean
 // Submission: 3697730 (https://dmoj.ca/submission/3697730)
 // Language: C++20 (CPP20)
-// Submitted: 2021-06-26T16:57:02+00:00
+// Submitted: June 26, 2021 at 04:57:02 PM UTC
 
 // Your First C++ Program
 
