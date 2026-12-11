@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc18s2
 # Submission: 3372820 (https://dmoj.ca/submission/3372820)
 # Language: Python (PY3)
-# Submitted: 2021-02-07T03:22:18+00:00
+# Submitted: February 07, 2021 at 03:22:18 AM UTC
 
 #CCC '18 S2 - Sunflowers
 
