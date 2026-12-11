@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc18s1
 # Submission: 3372232 (https://dmoj.ca/submission/3372232)
 # Language: Python (PY3)
-# Submitted: 2021-02-07T01:23:24+00:00
+# Submitted: February 07, 2021 at 01:23:24 AM UTC
 
 import sys
 input = sys.stdin.readline
