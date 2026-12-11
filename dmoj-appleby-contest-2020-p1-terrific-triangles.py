@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ac20p1
 # Submission: 3591817 (https://dmoj.ca/submission/3591817)
 # Language: Python (PY3)
-# Submitted: 2021-04-27T02:47:53+00:00
+# Submitted: April 27, 2021 at 02:47:53 AM UTC
 
 import math
 
