@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc10j3
 # Submission: 3130909 (https://dmoj.ca/submission/3130909)
 # Language: Python (PY3)
-# Submitted: 2020-11-13T23:02:06+00:00
+# Submitted: November 13, 2020 at 11:02:06 PM UTC
 
 #Solve 2010j3 using exec. (There will be a solution provided for this)
 
