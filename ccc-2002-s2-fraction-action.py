@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc02s2
 # Submission: 4568640 (https://dmoj.ca/submission/4568640)
 # Language: Python (PY3)
-# Submitted: 2022-05-19T01:54:38+00:00
+# Submitted: May 19, 2022 at 01:54:38 AM UTC
 
 # CCC '02 S2 - Fraction Action
 
