@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/dmpg18b1
 # Submission: 3557688 (https://dmoj.ca/submission/3557688)
 # Language: Python (PY3)
-# Submitted: 2021-04-12T16:15:37+00:00
+# Submitted: April 12, 2021 at 04:15:37 PM UTC
 
 import math
 
