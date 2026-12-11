@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc07j1
 # Submission: 2960925 (https://dmoj.ca/submission/2960925)
 # Language: Python (PY3)
-# Submitted: 2020-08-20T17:06:43+00:00
+# Submitted: August 20, 2020 at 05:06:43 PM UTC
 
 num1 = int(input())
 num2 = int(input())
