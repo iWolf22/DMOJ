@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc11j4
 # Submission: 4592402 (https://dmoj.ca/submission/4592402)
 # Language: Python (PY3)
-# Submitted: 2022-05-29T20:39:49+00:00
+# Submitted: May 29, 2022 at 08:39:49 PM UTC
 
 # CCC '11 J4 - Boring Business
 
