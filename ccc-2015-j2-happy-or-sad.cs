@@ -2,7 +2,7 @@
 // Problem URL: https://dmoj.ca/problem/ccc15j2
 // Submission: 3144316 (https://dmoj.ca/submission/3144316)
 // Language: C# (MONOCS)
-// Submitted: 2020-11-20T04:18:10+00:00
+// Submitted: November 20, 2020 at 04:18:10 AM UTC
 
 // Start of C#
 
