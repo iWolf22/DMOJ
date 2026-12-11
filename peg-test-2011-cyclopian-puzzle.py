@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/fur5
 # Submission: 3912707 (https://dmoj.ca/submission/3912707)
 # Language: Python (PY3)
-# Submitted: 2021-09-25T17:15:00+00:00
+# Submitted: September 25, 2021 at 05:15:00 PM UTC
 
 #Cyclopian Puzzle
 
