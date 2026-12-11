@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc18j3
 # Submission: 3371692 (https://dmoj.ca/submission/3371692)
 # Language: Python (PY3)
-# Submitted: 2021-02-06T23:35:03+00:00
+# Submitted: February 06, 2021 at 11:35:03 PM UTC
 
 num_list = []
 num_list = list(map(int,input().split()))
