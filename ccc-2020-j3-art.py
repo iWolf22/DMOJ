@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc20j3
 # Submission: 3432889 (https://dmoj.ca/submission/3432889)
 # Language: Python (PY3)
-# Submitted: 2021-02-18T15:27:01+00:00
+# Submitted: February 18, 2021 at 03:27:01 PM UTC
 
 # CCC '20 J3 - Art
 
