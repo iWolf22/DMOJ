@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/faircompetition
 # Submission: 4655677 (https://dmoj.ca/submission/4655677)
 # Language: Python (PY3)
-# Submitted: 2022-06-26T19:32:12+00:00
+# Submitted: June 26, 2022 at 07:32:12 PM UTC
 
 # Fair Competition
 
