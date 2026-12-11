@@ -2,7 +2,7 @@
 // Problem URL: https://dmoj.ca/problem/ccc17s1
 // Submission: 4761143 (https://dmoj.ca/submission/4761143)
 // Language: C++20 (CPP20)
-// Submitted: 2022-08-09T23:25:16+00:00
+// Submitted: August 09, 2022 at 11:25:16 PM UTC
 
 #include <iostream>
 using namespace std;
