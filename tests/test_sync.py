@@ -1,6 +1,7 @@
 """Offline checks for file safety, metadata, and per-problem Git commits."""
 import importlib.util
 import asyncio
+import os
 from pathlib import Path
 import tempfile
 import unittest
@@ -91,6 +92,12 @@ class SolutionTests(unittest.TestCase):
                 sync.save_solution(repo, {**self.problem, 'code': 'ccc20j'}, name, content, 'prefix collision', False)
             self.assertTrue(save(name, content.replace('print(1)', 'print(2)'), dry=True))
             self.assertEqual(repo.head.commit.hexsha, head)
+            if os.name != 'nt':
+                (root / name).chmod(0o755)
+                repo.index.add([name])
+                repo.index.commit('mark solution executable')
+                self.assertTrue(save(name, content.replace('print(1)', 'print(2)')))
+                self.assertEqual((repo.head.commit.tree / name).mode, 0o100755)
             new_name = sync.filename(self.problem, 'cpp')
             self.assertTrue(save(new_name, sync.solution_text('int main() {}\n', self.lines, '//')))
             self.assertFalse((root / name).exists())
