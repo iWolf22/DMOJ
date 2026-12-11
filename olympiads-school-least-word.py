@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/oly21practice93
 # Submission: 4133999 (https://dmoj.ca/submission/4133999)
 # Language: Python (PY3)
-# Submitted: 2021-12-24T01:23:36+00:00
+# Submitted: December 24, 2021 at 01:23:36 AM UTC
 
 # Least Word
 
