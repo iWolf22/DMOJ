@@ -16,7 +16,7 @@ Add your profile API token to the ignored `src/.env` file:
 DMOJ_API_TOKEN=<your token>
 ```
 
-Every run fetches the complete submission history and downloads the newest full AC for each problem. Identical files stay untouched; changed solutions get individual commits with runtime and memory to two decimal places, plus problem points. File headers and commit bodies show the submission date in UTC, for example `2020-12-20T00:35:50+00:00`. Requests are spaced at least 2.7 seconds apart.
+Every run fetches the complete submission history and downloads the newest full AC for each problem. Identical files stay untouched; changed solutions get individual commits with runtime and memory to two decimal places, plus problem points. File headers and commit bodies show the submission date in UTC, for example `December 20, 2020 at 12:35:50 AM UTC`. Requests are spaced at least 2.7 seconds apart.
 
 A visible Chromium window handles Cloudflare checks and reuses a dedicated browser profile outside the repository. Complete any interactive verification in that window if prompted.
 

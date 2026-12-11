@@ -145,7 +145,7 @@ def filename(problem, extension):
 
 def metadata(problem, submission, language):
     submitted = datetime.fromisoformat(submission['date'].replace('Z', '+00:00'))
-    submitted = submitted.astimezone(timezone.utc).isoformat(timespec='seconds')
+    submitted = submitted.astimezone(timezone.utc).strftime('%B %d, %Y at %I:%M:%S %p UTC')
     return [f'Problem: {problem["name"]} ({problem["code"]})',
             f'Problem URL: {BASE}/problem/{problem["code"]}',
             f'Submission: {submission["id"]} ({BASE}/submission/{submission["id"]})',

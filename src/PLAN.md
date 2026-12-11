@@ -38,7 +38,7 @@ Use lowercase, hyphenated names without repeating the organizer prefix. Keep the
 # Problem URL: https://dmoj.ca/problem/ccc20j1
 # Submission: <ID and URL>
 # Language: <language and runtime key>
-# Submitted: 2020-12-20T00:35:50+00:00
+# Submitted: December 20, 2020 at 12:35:50 AM UTC
 
 <original solution>
 ```
