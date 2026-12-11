@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/dwite09c5p2
 # Submission: 3355013 (https://dmoj.ca/submission/3355013)
 # Language: Python (PY3)
-# Submitted: 2021-02-02T17:01:48+00:00
+# Submitted: February 02, 2021 at 05:01:48 PM UTC
 
 #DWITE '09 R5 #2 - Round to Second Prime
 
