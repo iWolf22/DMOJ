@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc07j3
 # Submission: 2961315 (https://dmoj.ca/submission/2961315)
 # Language: Python (PY3)
-# Submitted: 2020-08-20T20:02:15+00:00
+# Submitted: August 20, 2020 at 08:02:15 PM UTC
 
 list1 = [100, 500,1000,5000,10000,25000,50000,100000,500000,1000000]
 num1 = int(input())
