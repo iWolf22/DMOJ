@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/hkccc15j3
 # Submission: 3557809 (https://dmoj.ca/submission/3557809)
 # Language: Python (PY3)
-# Submitted: 2021-04-12T17:22:10+00:00
+# Submitted: April 12, 2021 at 05:22:10 PM UTC
 
 # CCCHK '15 J3 - Queens can't attack me!
 
