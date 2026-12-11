@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc01s1
 # Submission: 3547344 (https://dmoj.ca/submission/3547344)
 # Language: Python (PY3)
-# Submitted: 2021-04-08T02:35:20+00:00
+# Submitted: April 08, 2021 at 02:35:20 AM UTC
 
 #CCC '01 S1 - Keeping Score
 
