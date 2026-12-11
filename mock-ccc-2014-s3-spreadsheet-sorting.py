@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/mockccc14s3
 # Submission: 4753164 (https://dmoj.ca/submission/4753164)
 # Language: Python (PY3)
-# Submitted: 2022-08-06T23:50:09+00:00
+# Submitted: August 06, 2022 at 11:50:09 PM UTC
 
 # Mock CCC '14 S3 - Spreadsheet Sorting
 
