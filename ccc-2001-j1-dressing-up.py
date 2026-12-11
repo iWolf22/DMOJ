@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc01j1
 # Submission: 3208077 (https://dmoj.ca/submission/3208077)
 # Language: Python (PY3)
-# Submitted: 2020-12-16T00:48:00+00:00
+# Submitted: December 16, 2020 at 12:48:00 AM UTC
 
 # CCC '01 J1 - Dressing Up
 
