@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/nccc5j5s3
 # Submission: 4050611 (https://dmoj.ca/submission/4050611)
 # Language: Python (PY3)
-# Submitted: 2021-11-21T04:06:16+00:00
+# Submitted: November 21, 2021 at 04:06:16 AM UTC
 
 # Mock CCC '18 Contest 5 J5/S3 - Directed Graph Connectivity
 
