@@ -2,7 +2,7 @@
 // Problem URL: https://dmoj.ca/problem/ccc19s2
 // Submission: 4766295 (https://dmoj.ca/submission/4766295)
 // Language: C++20 (CPP20)
-// Submitted: 2022-08-12T17:49:19+00:00
+// Submitted: August 12, 2022 at 05:49:19 PM UTC
 
 #include <iostream>
 #include <cmath>
