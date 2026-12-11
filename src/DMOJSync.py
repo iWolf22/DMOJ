@@ -4,6 +4,7 @@
 import argparse
 import asyncio
 from contextlib import asynccontextmanager
+from datetime import datetime, timezone
 from difflib import unified_diff
 import logging
 import os
@@ -143,11 +144,13 @@ def filename(problem, extension):
 
 
 def metadata(problem, submission, language):
+    submitted = datetime.fromisoformat(submission['date'].replace('Z', '+00:00'))
+    submitted = submitted.astimezone(timezone.utc).isoformat(timespec='seconds')
     return [f'Problem: {problem["name"]} ({problem["code"]})',
             f'Problem URL: {BASE}/problem/{problem["code"]}',
             f'Submission: {submission["id"]} ({BASE}/submission/{submission["id"]})',
             f'Language: {language.get("short_name") or language["common_name"]} ({language["key"]})',
-            f'Submitted: {submission["date"]}']
+            f'Submitted: {submitted}']
 
 
 def solution_text(source, lines, prefix):
@@ -164,10 +167,9 @@ def solution_text(source, lines, prefix):
 
 
 def commit_message(submission, problem, lines):
-    time = f'{submission["time"]:g} s' if submission['time'] is not None else 'N/A'
+    time = f'{submission["time"]:.2f} s' if submission['time'] is not None else 'N/A'
     memory = f'{submission["memory"] / 1024:.2f} MiB' if submission['memory'] is not None else 'N/A'
     subject = (f'Time: {time} | Memory: {memory} | '
-               f'Score: {submission["case_points"]:g}/{submission["case_total"]:g} | '
                f'Points: {problem["points"]:g} - DMOJSync')
     return subject + '\n\n' + '\n'.join(lines)
 
