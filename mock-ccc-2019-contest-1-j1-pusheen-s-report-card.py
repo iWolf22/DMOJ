@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/nccc6j1
 # Submission: 2132020 (https://dmoj.ca/submission/2132020)
 # Language: Python (PY3)
-# Submitted: 2020-06-06T17:36:18+00:00
+# Submitted: June 06, 2020 at 05:36:18 PM UTC
 
 CS452 = int(input())
 PHIL145 = int(input())
