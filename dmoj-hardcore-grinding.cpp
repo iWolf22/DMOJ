@@ -2,7 +2,7 @@
 // Problem URL: https://dmoj.ca/problem/grind
 // Submission: 4762965 (https://dmoj.ca/submission/4762965)
 // Language: C++20 (CPP20)
-// Submitted: 2022-08-10T22:41:22+00:00
+// Submitted: August 10, 2022 at 10:41:22 PM UTC
 
 #include <iostream>
 using namespace std;
