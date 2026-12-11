@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc14s2
 # Submission: 3434173 (https://dmoj.ca/submission/3434173)
 # Language: Python (PY3)
-# Submitted: 2021-02-19T02:41:26+00:00
+# Submitted: February 19, 2021 at 02:41:26 AM UTC
 
 #CCC '14 S2 - Assigning Partners
 
