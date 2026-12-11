@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc17j1
 # Submission: 3319925 (https://dmoj.ca/submission/3319925)
 # Language: Python (PY3)
-# Submitted: 2021-01-24T16:24:09+00:00
+# Submitted: January 24, 2021 at 04:24:09 PM UTC
 
 #CCC '17 J1 - Quadrant Selection
 
