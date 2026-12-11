@@ -2,7 +2,7 @@
 // Problem URL: https://dmoj.ca/problem/ccc15j1
 // Submission: 3144253 (https://dmoj.ca/submission/3144253)
 // Language: C# (MONOCS)
-// Submitted: 2020-11-20T03:28:19+00:00
+// Submitted: November 20, 2020 at 03:28:19 AM UTC
 
 // CCC '05 J1 - The Cell Sell
 
