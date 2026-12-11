@@ -2,7 +2,7 @@
 // Problem URL: https://dmoj.ca/problem/ccc21j4
 // Submission: 4875485 (https://dmoj.ca/submission/4875485)
 // Language: C++14 (CPP14)
-// Submitted: 2022-09-25T23:53:52+00:00
+// Submitted: September 25, 2022 at 11:53:52 PM UTC
 
 #include <iostream>
 #include <string>
