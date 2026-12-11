@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ccc17j2
 # Submission: 3319975 (https://dmoj.ca/submission/3319975)
 # Language: Python (PY3)
-# Submitted: 2021-01-24T16:30:55+00:00
+# Submitted: January 24, 2021 at 04:30:55 PM UTC
 
 #CCC '17 J2 - Shifty Sum
 
