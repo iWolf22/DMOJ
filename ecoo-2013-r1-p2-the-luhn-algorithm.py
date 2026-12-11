@@ -2,7 +2,7 @@
 # Problem URL: https://dmoj.ca/problem/ecoo13r1p2
 # Submission: 3520820 (https://dmoj.ca/submission/3520820)
 # Language: Python (PY3)
-# Submitted: 2021-03-31T03:21:06+00:00
+# Submitted: March 31, 2021 at 03:21:06 AM UTC
 
 num_list = []
 
